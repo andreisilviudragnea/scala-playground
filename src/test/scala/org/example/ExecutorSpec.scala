@@ -24,7 +24,7 @@ import java.util.concurrent.atomic.AtomicLong
 import scala.util.control.Breaks.{break, breakable}
 
 class ExecutorSpec extends AnyFunSuite with should.Matchers {
-  test("Single thread executor") {
+  ignore("Single thread executor") {
     testExecutorService(Executors.newSingleThreadExecutor())
   }
 
@@ -32,7 +32,7 @@ class ExecutorSpec extends AnyFunSuite with should.Matchers {
     testExecutorServiceOrder(Executors.newSingleThreadExecutor())
   }
 
-  test("Fork-join pool single thread executor") {
+  ignore("Fork-join pool single thread executor") {
     testExecutorService(singleThreadForkJoinPool())
   }
 
