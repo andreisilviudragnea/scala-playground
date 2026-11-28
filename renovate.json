@@ -16,6 +16,12 @@
       "matchPackageNames": ["sbt/sbt"],
       "matchUpdateTypes": ["major"],
       "enabled": false
+    },
+    {
+      "description": "The build targets Scala 2.13; Scala 3 is a port, not an update",
+      "matchDepNames": ["scala"],
+      "matchUpdateTypes": ["major"],
+      "enabled": false
     }
   ]
 }
