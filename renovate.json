@@ -1,7 +1,21 @@
 {
   "extends": [
-    "config:base",
+    "config:recommended",
     ":automergeAll",
     ":automergeBranch"
+  ],
+  "packageRules": [
+    {
+      "description": "sbt-typelevel generates .github/workflows/ci.yml and its githubWorkflowCheck rejects hand edits: its actions move with sbt-typelevel updates",
+      "matchManagers": ["github-actions"],
+      "matchFileNames": [".github/workflows/ci.yml"],
+      "enabled": false
+    },
+    {
+      "description": "sbt-typelevel is published for sbt 1 only",
+      "matchPackageNames": ["sbt/sbt"],
+      "matchUpdateTypes": ["major"],
+      "enabled": false
+    }
   ]
 }
