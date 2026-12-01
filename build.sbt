@@ -23,7 +23,7 @@ libraryDependencies ++= Seq(
   "org.typelevel" %% "cats-effect" % "3.7.1",
   "org.apache.kafka" % "kafka-clients" % "4.4.0",
   "org.scalatest" %% "scalatest" % "3.2.20" % Test,
-  "org.scalamock" %% "scalamock" % "6.2.0" % Test,
+  "org.scalamock" %% "scalamock" % "7.6.3" % Test,
   "com.github.ben-manes.caffeine" % "caffeine" % "3.3.1",
   "co.fs2" %% "fs2-core" % "3.16.0",
   "io.circe" %% "circe-generic" % "0.14.17",
