@@ -28,5 +28,5 @@ libraryDependencies ++= Seq(
   "co.fs2" %% "fs2-core" % "3.16.0",
   "io.circe" %% "circe-generic" % "0.14.17",
   "io.circe" %% "circe-parser" % "0.14.17",
-  "com.typesafe.scala-logging" %% "scala-logging" % "3.9.6"
+  "com.typesafe.scala-logging" %% "scala-logging" % "4.0.0"
 )
